@@ -1,6 +1,6 @@
 # Pages légales — POGMI
 
-Ces pages sont publiées par GitHub Pages pour l'application POGMI (JASSPYM,
+Ces pages sont publiées par GitHub Pages pour l'application POGMI (Jasspym Studio LLC,
 `com.jasspym.pogmigame` sur iOS, `com.jasspym.pogmi` sur Android).
 
 | Page | Adresse | Usage |
